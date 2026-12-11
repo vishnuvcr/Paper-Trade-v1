@@ -450,3 +450,5 @@
 {"error": "RuntimeError", "gate": false, "observed_ist": "2026-12-11T01:03:15.387241+05:30", "prospective_valid": false, "status": "DATA_UNAVAILABLE", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "SENSEX"}
 {"gate": false, "observed_ist": "2026-12-12T01:56:43.227088+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "NIFTY"}
 {"gate": false, "observed_ist": "2026-12-12T01:56:43.227560+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "SENSEX"}
+{"gate": false, "observed_ist": "2026-12-12T02:11:31.140356+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "NIFTY"}
+{"gate": false, "observed_ist": "2026-12-12T02:11:31.140773+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "SENSEX"}
