@@ -452,3 +452,5 @@
 {"gate": false, "observed_ist": "2026-12-12T01:56:43.227560+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "SENSEX"}
 {"gate": false, "observed_ist": "2026-12-12T02:11:31.140356+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "NIFTY"}
 {"gate": false, "observed_ist": "2026-12-12T02:11:31.140773+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "MC-RQ6-v1", "trade": false, "underlying": "SENSEX"}
+{"gate": false, "observed_ist": "2026-12-12T02:14:08.498108+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "NODIP_3W", "strategy_label": "NoDip \u2014 3W far expiry", "trade": false, "underlying": "NIFTY"}
+{"gate": false, "observed_ist": "2026-12-12T02:14:08.498736+05:30", "prospective_valid": false, "status": "NOT_TRADING_DAY", "strategy": "NODIP_1W", "strategy_label": "NoDip \u2014 1W far expiry", "trade": false, "underlying": "NIFTY"}
